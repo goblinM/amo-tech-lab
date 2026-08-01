@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# 简历包含联系方式；页面已隐藏下载入口，不发布到公共静态目录。
+public/*.pdf
+public/amo-cv.txt
+

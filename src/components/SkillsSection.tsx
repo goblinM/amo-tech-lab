@@ -1,0 +1,3 @@
+import { skillGroups } from '../data/portfolio';
+import { useLanguage } from '../i18n';
+export function SkillsSection() { const {language,t}=useLanguage(); return <section className="section skills-section" id="skills"><div className="section-title"><span>{t('capability')}</span><h2>{t('capabilityTitle')}</h2></div><div className="skills-grid">{skillGroups.map(group => <article className="skill-card" key={group.title.en}><header><h3>{group.title[language]}</h3><small>{group.level[language]}</small></header><div>{group.skills.map(skill => <span key={skill}>{skill}</span>)}</div></article>)}</div></section> }

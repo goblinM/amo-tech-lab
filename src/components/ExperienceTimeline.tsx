@@ -1,0 +1,3 @@
+import { experience } from '../data/portfolio';
+import { useLanguage } from '../i18n';
+export function ExperienceTimeline() { const {language,t}=useLanguage(); return <section className="section experience-section" id="experience"><div className="section-title"><span>{t('experienceLog')}</span><h2>{t('experienceTitle')}</h2></div><div className="experience-list">{experience.map(item => <article className="experience" key={item.company.en}><div><span>{item.period}</span><h3>{item.company[language]}</h3><p>{item.role[language]}</p></div><ul>{item.bullets[language].map(bullet => <li key={bullet}>{bullet}</li>)}</ul></article>)}</div></section> }
