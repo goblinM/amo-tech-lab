@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#17121c"><meta name="description" content="AMo的互动作品展厅。在四件作品中，探索 AI 产品决策、Python 系统设计和从想法到验证的过程。"><title>AmoLabs Atelier · AMo的作品展</title><link rel="stylesheet" href="style.css"><script src="architecture.js" defer></script><script src="app.js" defer></script></head>
+<body data-role="product">
+<a class="skip" href="#product/report">跳过展厅，直接看项目</a>
+<header class="mast"><a class="wordmark" href="#product" id="brand" aria-label="AmoLabs 返回展厅"><span class="monogram" aria-hidden="true">A</span><span>AMOLABS</span></a><div class="mast-right"><nav class="lenses" aria-label="切换投递岗位视角"><a href="#product" data-rolelink="product">AI 产品<span>经理</span></a><i aria-hidden="true"></i><a href="#engineering" data-rolelink="engineering">AI <span>应用</span>工程师</a></nav><button class="index-btn" id="openIndex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="6.5" width="18" height="14" rx="2"/><path d="M8 6V4.8C8 3.9 8.7 3.3 9.5 3.3h5c.8 0 1.5.6 1.5 1.5V6M3 11.5c5.8 2 12.2 2 18 0"/></svg><span>作品索引</span></button></div></header>
+<main>
+<section class="gallery" id="gallery" aria-labelledby="galleryTitle" tabindex="-1">
+  <div class="gallery-plate" aria-hidden="true"><div class="gallery-camera" id="galleryCamera"><img fetchpriority="high" decoding="async" width="1792" height="1024" src="assets/gallery.webp" alt=""><div class="ambient-glow"></div><div class="diegetic" id="wallLabels"><span class="hall-sign">R&amp;D Reporting<small>研发报表工坊</small></span><span class="plaque one">ONES</span><span class="plaque git">GitLab</span><span class="plaque sonar">SonarQube</span><span class="prism">Align<br>&amp; Aggregate</span></div></div></div><div class="gallery-shade"></div>
+  <div class="gallery-intro"><p class="eyebrow">AMo <span>/</span> 个人作品展</p><h1 id="galleryTitle" lang="en">Product<br><em>Atelier.</em></h1><p id="galleryDesc">遇到一个值得解决的问题，我喜欢先做出来，再看它能不能经得起真实使用。</p><a class="walk" id="enterTour" href="#product/report"><span class="playmark" aria-hidden="true"></span><span>进入产品导览</span></a></div>
+  <nav class="objects" aria-label="选择展厅里的作品">
+    <a class="object cube" data-exhibit="cube" href="#product/cube"><span class="locator" aria-hidden="true"></span><span><small>LEARNING</small>CubeKorean</span></a>
+    <a class="object ci" data-exhibit="ci" href="#product/ci"><span class="locator" aria-hidden="true"></span><span><small>DIAGNOSTICS</small>CI 诊断室</span></a>
+    <a class="object wati" data-exhibit="wati" href="#product/wati"><span class="locator" aria-hidden="true"></span><span><small>WORKFLOWS</small>Wati</span></a>
+    <a class="object report" data-exhibit="report" href="#product/report"><span class="locator" aria-hidden="true"></span><span><small>FEATURE EXHIBIT</small>研发报表工坊</span></a>
+  </nav>
+  <div class="gallery-bottom"><div><span class="tiny">CURATED BY AMO</span><span>点击展品，或向下漫步</span></div><button class="motion-toggle" id="motion" aria-pressed="false"><i aria-hidden="true">Ⅱ</i><span>暂停动效</span></button></div>
+</section>
+<div id="rooms"></div>
+<section class="endnote"><div><p class="eyebrow">END OF THE EXHIBITION</p><h2>谢谢你，<br>走到这里。</h2><p id="endline">带走的不是工具清单，而是我如何做一次产品判断。</p></div><div class="endlinks"><a data-other href="#engineering">换一个岗位视角</a><button data-index>打开作品索引</button><a data-lobby href="#product">回到展厅</a></div></section>
+</main><footer><span class="footerbrand">AmoLabs</span><span>AMo · 个人作品展</span></footer>
+<dialog id="indexDialog" aria-labelledby="indexTitle"><div class="dialoghead"><span class="eyebrow">EXHIBITION GUIDE</span><button data-close aria-label="关闭作品索引">×</button></div><h2 id="indexTitle">作品索引</h2><p id="indexIntro"></p><div id="indexList"></div><small>可直接进入项目，不必从头逛。</small></dialog>
+<dialog id="photoDialog" aria-labelledby="photoTitle"><div class="dialoghead"><span id="photoTitle">网站实拍</span><button data-close aria-label="关闭大图">×</button></div><img id="photo" alt=""><p id="photoCaption"></p></dialog>
+<noscript><p>本展厅使用 JavaScript 展示互动作品。也可直接访问 <a href="https://cubekorean.top/zh">CubeKorean 中文站</a> 或 <a href="https://github.com/goblinM/wati-automation/tree/main">Wati 项目源码</a>。</p></noscript>
+</body></html>

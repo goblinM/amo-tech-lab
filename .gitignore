@@ -1,5 +1,6 @@
 node_modules/
-dist/
+/dist/
+/dist-v1/
 *.tsbuildinfo
 .DS_Store
 .env
@@ -10,3 +11,4 @@ dist/
 public/*.pdf
 public/amo-cv.txt
 
+private/
